@@ -1,0 +1,18 @@
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\bin\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.exe
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\bin\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.deps.json
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\bin\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.runtimeconfig.json
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\bin\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.dll
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\bin\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.pdb
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS_FORMULARIOS.Form1.resources
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.csproj.GenerateResource.cache
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.AssemblyInfoInputs.cache
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.AssemblyInfo.cs
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.csproj.CoreCompileInputs.cache
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.dll
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\refint\EJERCICIOS FORMULARIOS.dll
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.pdb
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS FORMULARIOS.genruntimeconfig.cache
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\ref\EJERCICIOS FORMULARIOS.dll
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS_FORMULARIOS.conversor.resources
+C:\Users\eduar\source\repos\EJERCICIOS FORMULARIOS\EJERCICIOS FORMULARIOS\obj\Debug\net8.0-windows\EJERCICIOS_FORMULARIOS.calculadora.resources

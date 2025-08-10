@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EJERCICIOS FORMULARIOS/1.0.0": {
+        "runtime": {
+          "EJERCICIOS FORMULARIOS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EJERCICIOS FORMULARIOS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
